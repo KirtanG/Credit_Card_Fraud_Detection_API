@@ -1,0 +1,26 @@
+[project]
+name = "xgboost-fastapi"
+version = "0.1.0"
+description = "FastAPI application for Credit Card Fraud Detection using XGBoost"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi==0.122.0",
+    "uvicorn==0.40.0",
+    "xgboost==3.1.2",
+    "numpy==2.4.0",
+    "pandas==2.2.3",
+    "scikit-learn==1.8.0",
+    "pydantic==2.12.5",
+    "python-dotenv==1.2.1",
+    "jinja2==3.1.6",
+    "python-multipart==0.0.20",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.3.0",
+]
+
+

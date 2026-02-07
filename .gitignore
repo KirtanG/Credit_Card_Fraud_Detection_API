@@ -1,0 +1,9 @@
+.env
+__pycache__/
+bootstrap/
+just-validate/
+
+# Python / uv
+.venv/
+uv.lock
+*.pyc
